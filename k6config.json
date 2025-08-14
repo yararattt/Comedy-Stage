@@ -1,0 +1,6 @@
+{
+  "typescript": {
+    "enabled": true,
+    "tsconfig": "./tsconfig.json"
+  }
+}

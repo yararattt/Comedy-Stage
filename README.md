@@ -1,2 +1,50 @@
-# Comedy-Stage
-Edu project
+ComedyStage is a platform for booking comedy show venues and selling tickets. It connects comedians with verified venues, ensuring secure payments and hassle-free event management. The platform allows comedians to book stages, manage their schedules, and sell tickets directly to audiences. I want to start with booking comedy show venues, so artists can easyly book stage. Lets create home page, it will look like booking.com or arbnb home page with search. use shadcn components.i need to install new components like this: npx shadcn@canary add dropdown-menu. if you are using new componets give me instalation command (one line) a the end. 
+
+Here the full list of avalible components: 
+- accordion.tsx
+- alert-dialog.tsx
+- alert.tsx
+- aspect-ratio.tsx
+- avatar.tsx
+- badge.tsx
+- breadcrumb.tsx
+- button.tsx
+- calendar.tsx
+- card.tsx
+- carousel.tsx
+- chart.tsx
+- checkbox.tsx
+- collapsible.tsx
+- command.tsx
+- context-menu.tsx
+- dialog.tsx
+- drawer.tsx
+- dropdown-menu.tsx
+- form.tsx
+- hover-card.tsx
+- input-otp.tsx
+- input.tsx
+- label.tsx
+- menubar.tsx
+- navigation-menu.tsx
+- pagination.tsx
+- popover.tsx
+- progress.tsx
+- radio-group.tsx
+- resizable.tsx
+- scroll-area.tsx
+- select.tsx
+- separator.tsx
+- sheet.tsx
+- sidebar.tsx
+- skeleton.tsx
+- slider.tsx
+- sonner.tsx
+- switch.tsx
+- table.tsx
+- tabs.tsx
+- textarea.tsx
+- toggle-group.tsx
+- toggle.tsx
+- tooltip.tsx
+
